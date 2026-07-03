@@ -1,6 +1,6 @@
 # mangarg-repo
 
-Repositorio de extensiones para [Mangarg](https://github.com/alearenass090/mangarg).
+Repositorio de extensiones para [Mangarg](https://github.com/luzbelo-dev/mangarg).
 
 Este es un proyecto **independiente**. No forma parte de la aplicacion Mangarg. Es un repositorio de extensiones mantenido por la comunidad.
 
@@ -27,7 +27,7 @@ mangarg-repo/
 
 1. Abri Mangarg
 2. Anda a **Extensiones** > **Repos**
-3. Pega esta URL: `https://github.com/alearenass090/mangarg-repo`
+3. Pega esta URL: `https://github.com/luzbelo-dev/mangarg-repo`
 4. Toca **Agregar**
 5. Las extensiones aparecen en "Buscar extensiones"
 
